@@ -25,14 +25,23 @@ models:
       - name: br
         data_type: varchar
 
-      - name: regiao
+      - name: regiao_sigla
         data_type: varchar
 
-      - name: estado
+      - name: regiao_nome
+        data_type: varchar
+
+      - name: uf_sigla
+        data_type: varchar
+
+      - name: uf_nome
         data_type: varchar
 
       - name: tipo_area
         data_type: varchar
+
+      - name: data
+        data_type: date
 
       - name: ano
         data_type: integer

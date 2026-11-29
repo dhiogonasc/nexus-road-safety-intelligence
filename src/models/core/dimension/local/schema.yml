@@ -2,7 +2,6 @@ version: 2
 
 models:
   - name: dim_local
-
     config:
       contract:
         enforced: true 
@@ -16,24 +15,32 @@ models:
         tests:
           - unique
 
-      - name: uf
-        data_type: varchar
-
-      - name: br
-        data_type: varchar
-
-      - name: regiao
+      - name: regiao_sigla
         data_type: varchar
         tests:
           - not_null        
           - accepted_values:
               arguments:
                 values: [
-                  'centro-oeste', 'nordeste', 
-                  'norte', 'sudeste', 'sul'
+                  'co', 'ne', 'n', 'se', 's'
                 ]
 
-      - name: estado
+      - name: regiao_nome
+        data_type: varchar
+        tests:
+          - not_null        
+          - accepted_values:
+              arguments:
+                values: [
+                  'centro-oeste', 'nordeste', 'norte', 'sudeste', 'sul'
+                ]
+
+      - name: uf_sigla
+        data_type: varchar
+        tests:
+          - not_null
+
+      - name: uf_nome
         data_type: varchar
         tests:
           - not_null        
@@ -47,6 +54,9 @@ models:
                   'rio grande do norte', 'rio grande do sul', 'rondônia', 
                   'roraima', 'santa catarina', 'são paulo', 'sergipe', 'tocantins'
                 ]
+
+      - name: br
+        data_type: varchar
 
       - name: tipo_area
         data_type: varchar

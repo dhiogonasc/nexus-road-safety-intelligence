@@ -18,11 +18,14 @@ aggregation as (
         categoria.classificacao_acidente,
         clima.condicao_metereologica,
 
-        local.br,
-        local.regiao,
-        local.estado,
+        local.regiao_sigla,
+        local.regiao_nome,
+        local.uf_sigla,
+        local.uf_nome,
         local.tipo_area,
+        local.br,
 
+        tempo.data,
         tempo.ano,
         tempo.mes,
         tempo.mes_nome,

@@ -41,7 +41,7 @@ fact as (
         on staging.condicao_metereologica = clima.condicao_metereologica
 
     join {{ ref('dim_local') }} as local 
-        on staging.uf = local.uf
+        on staging.uf = local.uf_sigla
        and staging.br = local.br
        and staging.tipo_area = local.tipo_area
 

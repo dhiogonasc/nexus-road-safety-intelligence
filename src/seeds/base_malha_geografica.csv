@@ -1,29 +1,28 @@
-uf,regiao,estado
-df,centro-oeste,distrito federal
-go,centro-oeste,goiás
-mt,centro-oeste,mato grosso
-ms,centro-oeste,mato grosso do sul
-al,nordeste,alagoas
-ba,nordeste,bahia
-ce,nordeste,ceará
-ma,nordeste,maranhão
-pb,nordeste,paraíba
-pe,nordeste,pernambuco
-pi,nordeste,piauí
-rn,nordeste,rio grande do norte
-se,nordeste,sergipe
-ac,norte,acre
-ap,norte,amapá
-am,norte,amazonas
-pa,norte,pará
-ro,norte,rondônia
-rr,norte,roraima
-to,norte,tocantins
-es,sudeste,espírito santo
-mg,sudeste,minas gerais
-rj,sudeste,rio de janeiro
-sp,sudeste,são paulo
-pr,sul,paraná
-rs,sul,rio grande do sul
-sc,sul,santa catarina
-não informado,não informado,não informado
+regiao_sigla,regiao_nome,uf_sigla,uf_nome
+co,centro-oeste,df,distrito federal
+co,centro-oeste,go,goiás
+co,centro-oeste,mt,mato grosso
+co,centro-oeste,ms,mato grosso do sul
+ne,nordeste,al,alagoas
+ne,nordeste,ba,bahia
+ne,nordeste,ce,ceará
+ne,nordeste,ma,maranhão
+ne,nordeste,pb,paraíba
+ne,nordeste,pe,pernambuco
+ne,nordeste,pi,piauí
+ne,nordeste,rn,rio grande do norte
+ne,nordeste,se,sergipe
+n,norte,ac,acre
+n,norte,ap,amapá
+n,norte,am,amazonas
+n,norte,pa,pará
+n,norte,ro,rondônia
+n,norte,rr,roraima
+n,norte,to,tocantins
+se,sudeste,es,espírito santo
+se,sudeste,mg,minas gerais
+se,sudeste,rj,rio de janeiro
+se,sudeste,sp,são paulo
+s,sul,pr,paraná
+s,sul,rs,rio grande do sul
+s,sul,sc,santa catarina

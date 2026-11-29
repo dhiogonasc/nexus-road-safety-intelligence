@@ -18,28 +18,30 @@ staging as (
 
 enriched as (
     select
-        malha_geografica.regiao,
-        malha_geografica.estado,
-        staging.uf,
-        staging.br,
-        staging.tipo_area
+        malha_geografica.regiao_sigla,
+        malha_geografica.regiao_nome,
+        malha_geografica.uf_sigla,
+        malha_geografica.uf_nome,
+        staging.tipo_area,
+        staging.br
     from staging
     left join malha_geografica
-        on staging.uf = malha_geografica.uf 
+        on staging.uf = malha_geografica.uf_sigla
 ),
 
 dimension as (
     select
         md5(
-            uf || '-' || 
-            br || '-' || 
-            tipo_area
+            uf_sigla  || '-' || 
+            tipo_area || '-' ||
+            br
         ) as sk_local, 
-        enriched.uf,
-        enriched.br,
-        enriched.regiao,
-        enriched.estado,
-        enriched.tipo_area
+        regiao_sigla,
+        regiao_nome,
+        uf_sigla,
+        uf_nome,
+        tipo_area,
+        br
     from enriched
 )
 
